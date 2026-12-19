@@ -70,7 +70,7 @@ Training produces the following model files:
   Best-performing checkpoint during training
 
 
-> Model weights are not necessarily included in this repository.
+> Two .pth checkpoints are included. Set DATASET_PATH and OUTPUT_PATH to your own UrbanSound8K and output directories before running the Colab notebook.
 
 
 
